@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Singers</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #3a0ca3, #7209b7, #f72585);
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        h1 {
+            letter-spacing: 1px;
+        }
+        /* Glass container */
+        
+        .main-container {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 25px;
+            backdrop-filter: blur(12px);
+        }
+        /* Table */
+        
+        table {
+            color: white;
+            border-collapse: separate;
+            border-spacing: 0 10px;
+        }
+        
+        thead th {
+            border: none;
+            font-weight: 600;
+            color: #ff9ae6;
+            /* soft pink highlight */
+        }
+        
+        tbody tr {
+            background: rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+            border-radius: 10px;
+        }
+        
+        tbody td {
+            border: none;
+            padding: 12px;
+        }
+        /* Hover glow (purple/pink instead of green) */
+        
+        tbody tr:hover {
+            transform: scale(1.03);
+            background: rgba(255, 0, 200, 0.2);
+            box-shadow: 0 0 15px rgba(255, 0, 200, 0.6);
+            cursor: pointer;
+        }
+        /* "Now Playing" highlight */
+        
+        .playing {
+            background: rgba(255, 0, 200, 0.3) !important;
+            box-shadow: 0 0 20px rgba(255, 0, 200, 0.9);
+        }
+        /* Image styling */
+        
+        img {
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(255, 0, 200, 0.5);
+            transition: transform 0.3s ease;
+        }
+        
+        img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">🎤 Favorite Singers</h1>
+
+        <div class="main-container shadow-lg">
+            <div class="row align-items-center">
+
+                <!-- Image -->
+                <div class="col-sm-4 text-center">
+                    <img src="images/singer.png" class="img-fluid" alt="Singer">
+                </div>
+
+                <!-- Table -->
+                <div class="col-sm-8">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Singer</th>
+                                <th>DOB</th>
+                                <th>Best Songs</th>
+                            </tr>
+                        </thead>
+                        <tbody id="singerTable"></tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
